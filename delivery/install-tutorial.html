@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的工资在跳动 - 安装教程</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: 'PingFang SC','Noto Sans SC',-apple-system,sans-serif;
+    background: #1a1512;
+    color: #e8e0d6;
+    padding: 40px;
+    line-height: 1.7;
+  }
+  h1 { text-align:center; color:#E8C268; margin-bottom:10px; letter-spacing:4px; }
+  .sub { text-align:center; color:#998a7a; margin-bottom:40px; font-size:14px; }
+  .poster {
+    max-width:720px; margin:0 auto 60px;
+    background:#251c16; border-radius:20px;
+    border:1px solid rgba(232,194,104,.15);
+    padding:44px 38px; overflow:hidden;
+  }
+  .platform-tag {
+    display:inline-block; padding:5px 18px; border-radius:20px;
+    font-size:13px; font-weight:600; letter-spacing:1px; margin-bottom:24px;
+  }
+  .mac-tag { background:rgba(125,217,166,.12); color:#7DD9A6; }
+  .win-tag { background:rgba(100,149,237,.15); color:#8ab4f8; }
+  .step { display:flex; gap:18px; margin-bottom:28px; align-items:flex-start; }
+  .num {
+    flex-shrink:0; width:34px; height:34px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-weight:700; font-size:15px; line-height:1;
+  }
+  .num-normal { background:#E8C268; color:#251c16; }
+  .num-alert { background:#E87866; color:#fff; box-shadow:0 0 14px rgba(232,120,102,.35); animation:pulse 1.8s infinite; }
+  @keyframes pulse { 0%,100%{box-shadow:0 0 14px rgba(232,120,102,.35)} 50%{box-shadow:0 0 22px rgba(232,120,102,.55)} }
+  .step-body { flex:1; }
+  .step-title { font-weight:700; font-size:16px; margin-bottom:4px; }
+  .step-desc { color:#b0a394; font-size:14px; }
+  .alert-box {
+    border-left:4px solid #E87866; background:rgba(232,120,102,.08); padding:14px 18px;
+    border-radius:0 12px 12px 0; margin-top:6px; margin-bottom:4px;
+  }
+  .alert-box p { color:#f0c9bf; font-size:13.5px; margin:0; line-height:1.75; }
+  .alert-box strong { color:#E87866; }
+  .code-block {
+    background:#1a1512; border:1px solid rgba(255,255,255,.07); border-radius:10px;
+    padding:14px 18px; margin-top:6px; font-family:'JetBrains Mono','SF Mono',monospace;
+    font-size:12.5px; color:#E8C268; white-space:pre-wrap; word-break:break-all;
+  }
+  .divider { height:1px; background:linear-gradient(90deg,transparent,rgba(232,194,104,.25),transparent); margin:60px auto; max-width:500px; }
+  .footer-note { text-align:center; color:#665a4e; font-size:12px; margin-top:30px; }
+</style>
+</head>
+<body>
+
+<h1>🖥 我的工资在跳动</h1>
+<p class="sub">安装教程 · Mac &amp; Windows 双平台</p>
+
+<!-- ═════════ MAC ═════════ -->
+<div class="poster">
+  <span class="platform-tag mac-tag">🍎 macOS 安装</span>
+
+  <div class="step">
+    <div class="num num-normal">1</div>
+    <div class="step-body">
+      <div class="step-title">下载安装包</div>
+      <div class="step-desc">打开百度网盘，进入「🍎 Mac 版」文件夹，下载 <strong>.dmg</strong> 文件到桌面或下载文件夹。</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-normal">2</div>
+    <div class="step-body">
+      <div class="step-title">打开 .dmg 镜像</div>
+      <div class="step-desc">双击 .dmg 文件，系统自动挂载并弹出安装窗口。你会看到一个金色的「薪」字图标。</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-normal">3</div>
+    <div class="step-body">
+      <div class="step-title">拖拽安装</div>
+      <div class="step-desc">将「薪」字图标<strong>按住拖进</strong>右侧的「Applications（应用程序）」文件夹，松手即完成安装。</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-alert">⚠️</div>
+    <div class="step-body">
+      <div class="step-title" style="color:#E87866;">首次打开必须这样做！</div>
+      <div class="alert-box">
+        <p><strong>不要直接双击打开！</strong></p>
+        <p>因为软件没有经过 Apple 官方公证，macOS 会拦截：</p>
+        <p><strong>正确操作（必做一次）：</strong></p>
+        <p>① 在 Finder 中找到「我的工资在跳动」<br>② <strong>右键点击</strong>图标，选择菜单里的 <strong>「打开」</strong><br>③ 系统弹出确认窗口 → 点击 <strong>「仍要打开」</strong></p>
+        <p>✅ 之后就可以正常双击打开了，只需做这一次。</p>
+      </div>
+      <div class="code-block"># 如果右键方法无效，用终端放行：
+sudo xattr -rd com.apple.quarantine \
+  "/Applications/我的工资在跳动.app"</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-normal">5</div>
+    <div class="step-body">
+      <div class="step-title">完成 🎉</div>
+      <div class="step-desc">程序坞（Dock）出现金色「薪」字图标，双击即可启动。你的数据会自动保存在本地。</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ═════════ WINDOWS ═════════ -->
+<div class="poster">
+  <span class="platform-tag win-tag">🪟 Windows 安装</span>
+
+  <div class="step">
+    <div class="num num-normal">1</div>
+    <div class="step-body">
+      <div class="step-title">下载安装包</div>
+      <div class="step-desc">打开百度网盘，进入「🪟 Windows 版」文件夹。<br><strong>推荐</strong>下载 <code>Setup.exe</code>（正式安装版）；也可以选免安装版。</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-normal">2</div>
+    <div class="step-body">
+      <div class="step-title">运行安装程序</div>
+      <div class="step-desc">双击 <strong>Setup.exe</strong>，选择安装路径（默认即可），下一步直到安装完成。桌面上会出现快捷方式。</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-alert">⚠️</div>
+    <div class="step-body">
+      <div class="step-title" style="color:#E87866;">首次运行可能被拦截！</div>
+      <div class="alert-box">
+        <p><strong>Windows SmartScreen 会弹出蓝屏警告：</strong><br>「Windows 已保护你的电脑」</p>
+        <p><strong>解决方法（必做一次）：</strong></p>
+        <p>① 点击提示框中的 <strong>「更多信息」</strong>（蓝色小字链接）<br>② 出现新按钮 <strong>「仍要运行」</strong> → 点击它<br>③ 系统可能再弹一个确认 → 选「是」</p>
+        <p>✅ 之后就不会再拦了。这不是病毒，只是没有购买微软代码签名证书的正常现象。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-normal">4</div>
+    <div class="step-body">
+      <div class="step-title">免安装版说明（备选）</div>
+      <div class="step-desc">如果你下载的是 portable 版本（无后缀的 exe），解压后双击即可运行，不需要安装。数据存放在 exe 同级目录下。</div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num num-normal">5</div>
+    <div class="step-body">
+      <div class="step-title">完成 🎉</div>
+      <div class="step-desc">桌面快捷方式 / 开始菜单找到「我的工资在跳动」，双击启动。关闭时建议点「后台继续运行」，下次打开数据不丢失。</div>
+    </div>
+  </div>
+</div>
+
+<p class="footer-note">
+  如遇问题请联系卖家 · 数据全部本地存储，不上传任何服务器
+</p>
+
+</body>
+</html>
